@@ -1,0 +1,25 @@
+<idea-plugin>
+  <id>io.github.waellahbib1994.kubernetes.cronjob-trigger</id>
+  <name>Kubernetes CronJob Trigger</name>
+  <version>${project.version}</version>
+  <vendor url="https://github.com/waellahbib1994">Wael</vendor>
+  <description><![CDATA[
+    Adds a confirmation-protected action to create a Kubernetes Job from a selected CronJob.
+    Requires the bundled Kubernetes plugin and kubectl. See
+    <a href="https://github.com/waellahbib1994">the publisher's GitHub profile</a> for support.
+  ]]></description>
+  <change-notes><![CDATA[
+    Initial public release.
+  ]]></change-notes>
+  <idea-version since-build="262.11879.100" until-build="262.11879.100"/>
+  <depends>com.intellij.modules.platform</depends>
+  <depends>com.intellij.kubernetes</depends>
+  <actions>
+    <action id="CronJobTrigger.CreateJob"
+            class="io.github.waellahbib1994.kubernetes.cronjobtrigger.TriggerCronJobAction"
+            text="Trigger CronJob..."
+            description="Create a Job from this CronJob">
+      <add-to-group group-id="Kubernetes.ResourceActions" anchor="first"/>
+    </action>
+  </actions>
+</idea-plugin>
