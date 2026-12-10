@@ -6,7 +6,8 @@ CronJob, and generated Job name.
 
 ## Requirements and compatibility
 
-- IntelliJ IDEA 2026.2.4 (build 262.11879.100); other IDE builds are not currently declared compatible.
+- IntelliJ IDEA 2026.2 (build 262.11879.100 or newer); compatibility is declared through the 2026.2
+  release line. Other IDE release lines are not currently declared compatible.
 - The bundled Kubernetes plugin, enabled in the IDE.
 - `kubectl` available on the IDE's PATH or configured in the Kubernetes settings.
 - A local kubeconfig for the selected context; remote and WSL kubeconfigs are not supported.
